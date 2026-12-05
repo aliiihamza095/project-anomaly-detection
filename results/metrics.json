@@ -1,0 +1,134 @@
+{
+ "split": {
+  "train_days": 31,
+  "valid_days": 7,
+  "test_days": 7,
+  "train_rows": 11884,
+  "valid_rows": 2573,
+  "test_rows": 2796,
+  "test_anomalies": 127
+ },
+ "tuned": {
+  "statistical": {
+   "hour_z": 2.5,
+   "loc_rarity": 5.0,
+   "burst": 3,
+   "validation_f1": 0.876
+  },
+  "iforest": {
+   "quantile": 0.98,
+   "validation_f1": 0.657
+  }
+ },
+ "statistical": {
+  "precision": 0.917,
+  "recall": 0.874,
+  "f1": 0.895,
+  "tn": 2659,
+  "fp": 10,
+  "fn": 16,
+  "tp": 111,
+  "fp_pct_of_normal": 0.37,
+  "pr_auc": 0.849,
+  "recall_by_type": {
+   "combined": 1.0,
+   "failed_burst": 1.0,
+   "location_change": 0.32,
+   "new_device": 1.0,
+   "takeover_after_burst": 1.0,
+   "unusual_hour": 0.83
+  },
+  "benign_flagged": {
+   "benign_late_night": 1.0,
+   "benign_new_phone": 1.0,
+   "benign_travel": 0.0
+  },
+  "benign_n": {
+   "benign_late_night": 2,
+   "benign_new_phone": 8,
+   "benign_travel": 11
+  }
+ },
+ "iforest": {
+  "precision": 0.923,
+  "recall": 0.567,
+  "f1": 0.702,
+  "tn": 2663,
+  "fp": 6,
+  "fn": 55,
+  "tp": 72,
+  "fp_pct_of_normal": 0.22,
+  "pr_auc": 0.707,
+  "recall_by_type": {
+   "combined": 0.78,
+   "failed_burst": 0.98,
+   "location_change": 0.05,
+   "new_device": 0.0,
+   "takeover_after_burst": 1.0,
+   "unusual_hour": 0.33
+  },
+  "benign_flagged": {
+   "benign_late_night": 1.0,
+   "benign_new_phone": 0.0,
+   "benign_travel": 0.0
+  },
+  "benign_n": {
+   "benign_late_night": 2,
+   "benign_new_phone": 8,
+   "benign_travel": 11
+  }
+ },
+ "combined": {
+  "precision": 0.888,
+  "recall": 0.874,
+  "f1": 0.881,
+  "tn": 2655,
+  "fp": 14,
+  "fn": 16,
+  "tp": 111,
+  "fp_pct_of_normal": 0.52,
+  "pr_auc": 0.9,
+  "recall_by_type": {
+   "combined": 1.0,
+   "failed_burst": 1.0,
+   "location_change": 0.32,
+   "new_device": 1.0,
+   "takeover_after_burst": 1.0,
+   "unusual_hour": 0.83
+  },
+  "benign_flagged": {
+   "benign_late_night": 1.0,
+   "benign_new_phone": 1.0,
+   "benign_travel": 0.0
+  },
+  "benign_n": {
+   "benign_late_night": 2,
+   "benign_new_phone": 8,
+   "benign_travel": 11
+  }
+ },
+ "risk_levels": [
+  {
+   "risk_level": "Low",
+   "alerts": 50,
+   "injected_anomalies": 38,
+   "harmless_events": 8,
+   "precision": 0.76
+  },
+  {
+   "risk_level": "Medium",
+   "alerts": 13,
+   "injected_anomalies": 11,
+   "harmless_events": 2,
+   "precision": 0.846
+  },
+  {
+   "risk_level": "High",
+   "alerts": 62,
+   "injected_anomalies": 62,
+   "harmless_events": 0,
+   "precision": 1.0
+  }
+ ],
+ "example_user": "U037"
+}

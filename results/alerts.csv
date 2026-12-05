@@ -1,0 +1,538 @@
+login_id,timestamp,user_id,location_category,device_id,risk_points,risk_level,reasons,is_anomaly,anomaly_type,benign_event,split
+L000056,2026-09-01 06:38:28,U007,foreign_unknown,DEV-NEW-0190,1,Low,unusual combination of features (Isolation Forest),1,combined,none,train
+L000215,2026-09-01 13:46:17,U015,vpn,DEV-015-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L000421,2026-09-02 02:57:26,U058,foreign_unknown,DEV-NEW-0203,1,Low,unusual combination of features (Isolation Forest),1,combined,none,train
+L000427,2026-09-02 03:18:04,U056,public_wifi,DEV-056-1,1,Low,unusual combination of features (Isolation Forest),0,none,benign_late_night,train
+L000435,2026-09-02 04:22:48,U026,campus,DEV-026-1,2,Medium,unusual hour (8.9 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L000477,2026-09-02 09:41:27,U046,home_city,DEV-046-1,1,Low,unusual hour (8.1 h from the user's usual time),1,unusual_hour,none,train
+L000831,2026-09-03 02:33:48,U018,foreign_unknown,DEV-NEW-0155,2,Medium,unusual hour (9.9 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L000837,2026-09-03 03:40:36,U053,foreign_unknown,DEV-NEW-0173,1,Low,unusual combination of features (Isolation Forest),1,combined,none,train
+L000974,2026-09-03 12:20:17,U050,home_city,DEV-050-2,2,Medium,unusual hour (10.8 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L001043,2026-09-03 14:14:33,U038,home_city,DEV-038-1,1,Low,unusual hour (5.6 h from the user's usual time),1,unusual_hour,none,train
+L001265,2026-09-04 01:32:26,U056,foreign_unknown,DEV-NEW-0195,1,Low,unusual combination of features (Isolation Forest),1,combined,none,train
+L001290,2026-09-04 03:21:10,U040,home_city,DEV-040-1,1,Low,unusual hour (7.9 h from the user's usual time),1,unusual_hour,none,train
+L001300,2026-09-04 04:58:32,U014,foreign_unknown,DEV-NEW-0154,2,Medium,unusual hour (7.4 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L001320,2026-09-04 08:56:22,U041,home_city,DEV-041-1,1,Low,unusual hour (7.3 h from the user's usual time),1,unusual_hour,none,train
+L001484,2026-09-04 14:00:28,U029,home_city,DEV-029-1,1,Low,unusual hour (5.6 h from the user's usual time),1,unusual_hour,none,train
+L001617,2026-09-04 20:34:47,U003,foreign_unknown,DEV-NEW-0196,2,Medium,unusual hour (8.1 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L001619,2026-09-04 20:38:15,U018,foreign_unknown,DEV-NEW-0156,2,Medium,unusual hour (8.2 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L001708,2026-09-05 02:57:45,U057,foreign_unknown,DEV-NEW-0161,1,Low,unusual combination of features (Isolation Forest),1,combined,none,train
+L001725,2026-09-05 04:46:26,U033,campus,DEV-033-1,2,Medium,unusual hour (9.2 h from the user's usual time); also unusual overall (Isolation Forest),0,none,benign_late_night,train
+L001733,2026-09-05 05:19:57,U034,public_wifi,DEV-034-1,2,Medium,unusual hour (9.6 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L001739,2026-09-05 06:00:39,U009,foreign_unknown,DEV-NEW-0172,2,Medium,unusual hour (6.6 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L001833,2026-09-05 19:35:05,U018,campus,DEV-018-1,1,Low,unusual hour (7.2 h from the user's usual time),1,unusual_hour,none,train
+L001842,2026-09-05 20:04:56,U037,public_wifi,DEV-037-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L001845,2026-09-05 20:19:52,U045,home_city,DEV-045-1,1,Low,unusual hour (5.8 h from the user's usual time),1,unusual_hour,none,train
+L001935,2026-09-06 04:04:21,U004,campus,DEV-004-1,1,Low,unusual hour (8.5 h from the user's usual time),1,unusual_hour,none,train
+L001937,2026-09-06 04:27:21,U059,foreign_unknown,DEV-NEW-0151,1,Low,unusual combination of features (Isolation Forest),1,combined,none,train
+L001976,2026-09-06 12:06:08,U045,home_city,DEV-045-1,2,Medium,unusual hour (9.9 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L002137,2026-09-07 01:20:28,U048,home_city,DEV-048-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L002335,2026-09-07 13:03:22,U039,campus,DEV-039-1,1,Low,unusual hour (6.5 h from the user's usual time),1,unusual_hour,none,train
+L002341,2026-09-07 13:17:17,U034,home_city,DEV-034-1,1,Low,unusual hour (6.4 h from the user's usual time),1,unusual_hour,none,train
+L002353,2026-09-07 13:27:46,U031,campus,DEV-031-1,1,Low,unusual hour (6.0 h from the user's usual time),1,unusual_hour,none,train
+L002474,2026-09-07 18:15:34,U008,foreign_unknown,DEV-NEW-0214,1,Low,unusual combination of features (Isolation Forest),1,failed_burst,none,train
+L002475,2026-09-07 18:15:56,U008,foreign_unknown,DEV-NEW-0214,1,Low,unusual combination of features (Isolation Forest),1,failed_burst,none,train
+L002476,2026-09-07 18:16:02,U008,foreign_unknown,DEV-NEW-0214,2,Medium,burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002477,2026-09-07 18:16:21,U008,foreign_unknown,DEV-NEW-0214,2,Medium,burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002478,2026-09-07 18:16:33,U008,foreign_unknown,DEV-NEW-0214,2,Medium,burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002479,2026-09-07 18:16:55,U008,foreign_unknown,DEV-NEW-0214,2,Medium,burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002480,2026-09-07 18:17:17,U008,foreign_unknown,DEV-NEW-0214,2,Medium,burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002481,2026-09-07 18:17:23,U008,foreign_unknown,DEV-NEW-0214,2,Medium,burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002573,2026-09-07 21:57:12,U046,vpn,DEV-NEW-0221,1,Low,unusual combination of features (Isolation Forest),1,failed_burst,none,train
+L002574,2026-09-07 21:57:27,U046,vpn,DEV-NEW-0221,2,Medium,burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002575,2026-09-07 21:57:57,U046,vpn,DEV-NEW-0221,2,Medium,burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002576,2026-09-07 21:58:10,U046,vpn,DEV-NEW-0221,2,Medium,burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002577,2026-09-07 21:58:34,U046,vpn,DEV-NEW-0221,2,Medium,burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002578,2026-09-07 21:58:46,U046,vpn,DEV-NEW-0221,2,Medium,burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002579,2026-09-07 21:59:10,U046,vpn,DEV-NEW-0221,2,Medium,burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002631,2026-09-08 03:32:25,U033,vpn,DEV-NEW-0212,2,Medium,unusual hour (7.9 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002632,2026-09-08 03:32:59,U033,vpn,DEV-NEW-0212,2,Medium,unusual hour (7.9 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002633,2026-09-08 03:33:18,U033,vpn,DEV-NEW-0212,3,High,unusual hour (8.0 h from the user's usual time); burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002634,2026-09-08 03:33:49,U033,vpn,DEV-NEW-0212,3,High,unusual hour (8.0 h from the user's usual time); burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002635,2026-09-08 03:34:15,U033,vpn,DEV-NEW-0212,3,High,unusual hour (8.0 h from the user's usual time); burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002637,2026-09-08 03:34:40,U033,vpn,DEV-NEW-0212,3,High,unusual hour (8.0 h from the user's usual time); burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002638,2026-09-08 03:34:56,U033,vpn,DEV-NEW-0212,3,High,unusual hour (8.0 h from the user's usual time); burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002639,2026-09-08 03:35:09,U033,vpn,DEV-NEW-0212,3,High,unusual hour (8.0 h from the user's usual time); burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002640,2026-09-08 03:35:40,U033,vpn,DEV-NEW-0212,3,High,unusual hour (8.0 h from the user's usual time); burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002641,2026-09-08 03:35:47,U033,vpn,DEV-NEW-0212,3,High,unusual hour (8.0 h from the user's usual time); burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002642,2026-09-08 03:36:10,U033,vpn,DEV-NEW-0212,3,High,unusual hour (8.0 h from the user's usual time); burst of 11 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002643,2026-09-08 03:36:15,U033,vpn,DEV-NEW-0212,3,High,unusual hour (8.0 h from the user's usual time); burst of 12 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L002644,2026-09-08 03:36:43,U033,vpn,DEV-NEW-0212,3,High,unusual hour (8.0 h from the user's usual time); burst of 12 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,train
+L002650,2026-09-08 04:30:48,U002,foreign_unknown,DEV-NEW-0180,2,Medium,unusual hour (8.0 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L002659,2026-09-08 05:42:54,U030,home_city,DEV-030-1,2,Medium,unusual hour (10.3 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L002661,2026-09-08 06:10:03,U003,campus,DEV-003-1,1,Low,unusual hour (6.3 h from the user's usual time),1,unusual_hour,none,train
+L002749,2026-09-08 11:27:36,U049,home_city,DEV-049-1,1,Low,unusual hour (9.3 h from the user's usual time),0,none,benign_late_night,train
+L002799,2026-09-08 12:36:45,U018,home_city,DEV-018-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L003013,2026-09-08 19:47:38,U024,foreign_unknown,DEV-NEW-0137,2,Medium,unusual hour (7.2 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L003027,2026-09-08 20:20:41,U042,foreign_unknown,DEV-NEW-0159,1,Low,unusual combination of features (Isolation Forest),1,combined,none,train
+L003059,2026-09-08 21:46:40,U001,other_city,DEV-NEW-0223,2,Medium,unusual hour (9.0 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L003060,2026-09-08 21:47:07,U001,other_city,DEV-NEW-0223,2,Medium,unusual hour (9.1 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L003061,2026-09-08 21:47:12,U001,other_city,DEV-NEW-0223,3,High,unusual hour (9.1 h from the user's usual time); burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L003062,2026-09-08 21:47:22,U001,other_city,DEV-NEW-0223,3,High,unusual hour (9.1 h from the user's usual time); burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L003063,2026-09-08 21:47:40,U001,other_city,DEV-NEW-0223,3,High,unusual hour (9.1 h from the user's usual time); burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L003064,2026-09-08 21:48:15,U001,other_city,DEV-NEW-0223,3,High,unusual hour (9.1 h from the user's usual time); burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L003065,2026-09-08 21:48:44,U001,other_city,DEV-NEW-0223,3,High,unusual hour (9.1 h from the user's usual time); burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L003066,2026-09-08 21:49:19,U001,other_city,DEV-NEW-0223,3,High,unusual hour (9.1 h from the user's usual time); burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L003067,2026-09-08 21:49:26,U001,other_city,DEV-NEW-0223,3,High,unusual hour (9.1 h from the user's usual time); burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L003108,2026-09-09 01:06:27,U034,campus,DEV-034-1,1,Low,unusual hour (5.4 h from the user's usual time),1,unusual_hour,none,train
+L003117,2026-09-09 01:49:12,U031,foreign_unknown,DEV-NEW-0188,1,Low,unusual hour (6.4 h from the user's usual time),1,combined,none,train
+L003122,2026-09-09 02:09:47,U007,campus,DEV-007-1,2,Medium,unusual hour (10.2 h from the user's usual time); also unusual overall (Isolation Forest),0,none,benign_late_night,train
+L003134,2026-09-09 03:30:11,U005,campus,DEV-005-1,1,Low,unusual hour (9.2 h from the user's usual time),1,unusual_hour,none,train
+L003149,2026-09-09 05:26:18,U040,foreign_unknown,DEV-NEW-0194,2,Medium,unusual hour (10.0 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L003325,2026-09-09 13:48:00,U032,home_city,DEV-032-1,1,Low,unusual hour (5.8 h from the user's usual time),1,unusual_hour,none,train
+L003557,2026-09-10 02:48:13,U051,foreign_unknown,DEV-NEW-0206,1,Low,unusual combination of features (Isolation Forest),1,combined,none,train
+L003564,2026-09-10 04:06:35,U059,public_wifi,DEV-059-1,1,Low,unusual combination of features (Isolation Forest),1,unusual_hour,none,train
+L003581,2026-09-10 06:29:13,U025,foreign_unknown,DEV-NEW-0208,1,Low,unusual hour (6.1 h from the user's usual time),1,combined,none,train
+L003726,2026-09-10 13:23:19,U020,public_wifi,DEV-020-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L003761,2026-09-10 14:20:09,U010,other_city,DEV-NEW-0227,1,Low,unusual combination of features (Isolation Forest),1,failed_burst,none,train
+L003762,2026-09-10 14:20:45,U010,other_city,DEV-NEW-0227,2,Medium,burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L003763,2026-09-10 14:20:55,U010,other_city,DEV-NEW-0227,2,Medium,burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L003764,2026-09-10 14:21:07,U010,other_city,DEV-NEW-0227,2,Medium,burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L003765,2026-09-10 14:21:22,U010,other_city,DEV-NEW-0227,2,Medium,burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,train
+L003858,2026-09-10 19:12:29,U024,public_wifi,DEV-024-2,1,Low,unusual hour (6.6 h from the user's usual time),1,unusual_hour,none,train
+L003868,2026-09-10 19:28:44,U017,foreign_unknown,DEV-NEW-0150,1,Low,unusual hour (6.7 h from the user's usual time),1,combined,none,train
+L003888,2026-09-10 20:26:23,U043,home_city,DEV-043-1,1,Low,unusual hour (5.4 h from the user's usual time),1,unusual_hour,none,train
+L003955,2026-09-11 02:22:08,U021,foreign_unknown,DEV-NEW-0207,2,Medium,unusual hour (10.0 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L003966,2026-09-11 03:00:06,U035,foreign_unknown,DEV-NEW-0189,2,Medium,unusual hour (7.7 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L003989,2026-09-11 06:33:12,U028,home_city,DEV-028-1,2,Medium,unusual hour (11.0 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L003991,2026-09-11 07:02:47,U056,home_city,DEV-056-2,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L004293,2026-09-11 19:23:49,U059,home_city,DEV-059-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L004387,2026-09-12 01:46:58,U024,campus,DEV-024-1,2,Medium,unusual hour (10.8 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L004421,2026-09-12 07:03:54,U051,home_city,DEV-051-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L004428,2026-09-12 10:10:40,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004429,2026-09-12 10:11:13,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004430,2026-09-12 10:11:50,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004431,2026-09-12 10:12:02,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004432,2026-09-12 10:12:11,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004433,2026-09-12 10:12:27,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004434,2026-09-12 10:12:40,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004435,2026-09-12 10:13:11,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004436,2026-09-12 10:13:24,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 11 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004437,2026-09-12 10:13:34,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 12 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004438,2026-09-12 10:14:01,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 13 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004439,2026-09-12 10:14:35,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 14 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004440,2026-09-12 10:15:00,U001,foreign_unknown,DEV-NEW-0211,2,Medium,burst of 14 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,train
+L004445,2026-09-12 11:33:38,U042,home_city,DEV-042-1,2,Medium,unusual hour (9.7 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L004534,2026-09-12 19:32:48,U048,foreign_unknown,DEV-NEW-0144,2,Medium,unusual hour (6.7 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L004644,2026-09-13 02:44:46,U010,home_city,DEV-010-1,2,Medium,unusual hour (10.0 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L004657,2026-09-13 03:41:37,U046,home_city,DEV-046-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L004661,2026-09-13 03:50:27,U011,foreign_unknown,DEV-NEW-0130,2,Medium,unusual hour (8.8 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L004678,2026-09-13 06:45:48,U015,home_city,DEV-015-2,1,Low,unusual hour (5.9 h from the user's usual time),1,unusual_hour,none,train
+L004710,2026-09-13 15:31:14,U045,foreign_unknown,DEV-NEW-0139,2,Medium,unusual hour (10.6 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L004747,2026-09-13 18:35:03,U055,other_city,DEV-055-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L004848,2026-09-14 01:07:59,U030,home_city,DEV-030-1,1,Low,unusual hour (5.7 h from the user's usual time),1,unusual_hour,none,train
+L004883,2026-09-14 03:39:26,U036,home_city,DEV-036-1,1,Low,unusual hour (8.0 h from the user's usual time),1,unusual_hour,none,train
+L004889,2026-09-14 05:38:03,U031,foreign_unknown,DEV-NEW-0141,2,Medium,unusual hour (10.2 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L004944,2026-09-14 10:11:22,U052,vpn,DEV-NEW-0229,1,Low,unusual combination of features (Isolation Forest),1,failed_burst,none,train
+L004945,2026-09-14 10:11:50,U052,vpn,DEV-NEW-0229,2,Medium,burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004947,2026-09-14 10:12:07,U052,vpn,DEV-NEW-0229,2,Medium,burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004948,2026-09-14 10:12:19,U052,vpn,DEV-NEW-0229,2,Medium,burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004949,2026-09-14 10:12:38,U052,vpn,DEV-NEW-0229,2,Medium,burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004950,2026-09-14 10:12:59,U052,vpn,DEV-NEW-0229,2,Medium,burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004951,2026-09-14 10:13:37,U052,vpn,DEV-NEW-0229,2,Medium,burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004952,2026-09-14 10:13:49,U052,vpn,DEV-NEW-0229,2,Medium,burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004953,2026-09-14 10:14:14,U052,vpn,DEV-NEW-0229,2,Medium,burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004955,2026-09-14 10:14:33,U052,vpn,DEV-NEW-0229,2,Medium,burst of 11 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004956,2026-09-14 10:14:52,U052,vpn,DEV-NEW-0229,2,Medium,burst of 12 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004957,2026-09-14 10:15:18,U052,vpn,DEV-NEW-0229,2,Medium,burst of 13 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L004959,2026-09-14 10:15:28,U052,vpn,DEV-NEW-0229,2,Medium,burst of 14 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L005045,2026-09-14 12:19:34,U021,home_city,DEV-021-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L005073,2026-09-14 13:03:30,U025,campus,DEV-025-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L005205,2026-09-14 17:30:00,U012,home_city,DEV-012-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L005204,2026-09-14 17:30:00,U017,campus,DEV-017-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L005519,2026-09-15 13:02:39,U017,vpn,DEV-017-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L005705,2026-09-15 20:33:01,U047,vpn,DEV-047-1,1,Low,unusual hour (5.2 h from the user's usual time),1,unusual_hour,none,train
+L005762,2026-09-16 01:19:05,U016,foreign_unknown,DEV-NEW-0162,2,Medium,unusual hour (11.2 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L005812,2026-09-16 04:47:43,U021,home_city,DEV-021-1,1,Low,unusual hour (7.6 h from the user's usual time),1,unusual_hour,none,train
+L005815,2026-09-16 05:41:12,U006,vpn,DEV-NEW-0225,2,Medium,unusual hour (6.5 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L005816,2026-09-16 05:41:40,U006,vpn,DEV-NEW-0225,2,Medium,unusual hour (6.5 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L005817,2026-09-16 05:41:55,U006,vpn,DEV-NEW-0225,3,High,unusual hour (6.5 h from the user's usual time); burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L005818,2026-09-16 05:42:24,U006,vpn,DEV-NEW-0225,3,High,unusual hour (6.5 h from the user's usual time); burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L005819,2026-09-16 05:42:53,U006,vpn,DEV-NEW-0225,3,High,unusual hour (6.5 h from the user's usual time); burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006134,2026-09-16 19:37:27,U016,campus,DEV-016-1,1,Low,unusual hour (7.1 h from the user's usual time),1,unusual_hour,none,train
+L006235,2026-09-17 02:59:35,U018,home_city,DEV-018-2,2,Medium,unusual hour (9.4 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L006247,2026-09-17 04:21:03,U026,home_city,DEV-026-1,2,Medium,unusual hour (8.9 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L006264,2026-09-17 06:18:47,U023,public_wifi,DEV-023-1,2,Medium,unusual hour (6.1 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L006391,2026-09-17 12:26:49,U016,branch_office,DEV-016-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L006444,2026-09-17 13:49:59,U037,campus,DEV-037-1,1,Low,unusual hour (5.8 h from the user's usual time),1,unusual_hour,none,train
+L006486,2026-09-17 15:04:52,U059,other_city,DEV-059-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L006624,2026-09-17 20:40:07,U001,foreign_unknown,DEV-NEW-0142,1,Low,unusual hour (7.9 h from the user's usual time),1,combined,none,train
+L006698,2026-09-18 03:12:06,U002,foreign_unknown,DEV-NEW-0170,2,Medium,unusual hour (9.3 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L006704,2026-09-18 03:30:56,U018,campus,DEV-018-1,1,Low,unusual hour (8.9 h from the user's usual time),1,unusual_hour,none,train
+L006708,2026-09-18 03:38:58,U049,home_city,DEV-049-2,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L006761,2026-09-18 10:16:55,U035,vpn,DEV-NEW-0217,2,Medium,unusual hour (9.0 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006763,2026-09-18 10:17:09,U035,vpn,DEV-NEW-0217,2,Medium,unusual hour (9.0 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006764,2026-09-18 10:17:20,U035,vpn,DEV-NEW-0217,3,High,unusual hour (9.0 h from the user's usual time); burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006765,2026-09-18 10:17:35,U035,vpn,DEV-NEW-0217,3,High,unusual hour (9.0 h from the user's usual time); burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006766,2026-09-18 10:17:53,U035,vpn,DEV-NEW-0217,3,High,unusual hour (9.0 h from the user's usual time); burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006767,2026-09-18 10:18:02,U035,vpn,DEV-NEW-0217,3,High,unusual hour (9.0 h from the user's usual time); burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006768,2026-09-18 10:18:26,U035,vpn,DEV-NEW-0217,3,High,unusual hour (9.0 h from the user's usual time); burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006769,2026-09-18 10:18:43,U035,vpn,DEV-NEW-0217,3,High,unusual hour (9.0 h from the user's usual time); burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006770,2026-09-18 10:19:15,U035,vpn,DEV-NEW-0217,3,High,unusual hour (9.0 h from the user's usual time); burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006772,2026-09-18 10:19:51,U035,vpn,DEV-NEW-0217,3,High,unusual hour (9.0 h from the user's usual time); burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006773,2026-09-18 10:20:07,U035,vpn,DEV-NEW-0217,3,High,unusual hour (8.9 h from the user's usual time); burst of 11 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006774,2026-09-18 10:20:43,U035,vpn,DEV-NEW-0217,3,High,unusual hour (8.9 h from the user's usual time); burst of 12 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006775,2026-09-18 10:21:02,U035,vpn,DEV-NEW-0217,3,High,unusual hour (8.9 h from the user's usual time); burst of 13 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006776,2026-09-18 10:21:23,U035,vpn,DEV-NEW-0217,3,High,unusual hour (8.9 h from the user's usual time); burst of 14 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L006777,2026-09-18 10:21:52,U035,vpn,DEV-NEW-0217,3,High,unusual hour (8.9 h from the user's usual time); burst of 14 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,train
+L006890,2026-09-18 13:18:53,U008,vpn,DEV-008-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L006898,2026-09-18 13:28:50,U014,campus,DEV-014-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L007045,2026-09-18 19:21:46,U047,foreign_unknown,DEV-NEW-0138,2,Medium,unusual hour (6.4 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L007046,2026-09-18 19:26:27,U032,public_wifi,DEV-032-2,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L007136,2026-09-19 01:52:46,U005,campus,DEV-005-1,2,Medium,unusual hour (10.8 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L007164,2026-09-19 06:40:14,U028,home_city,DEV-028-1,2,Medium,unusual hour (11.1 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L007178,2026-09-19 11:09:47,U044,home_city,DEV-044-1,2,Medium,unusual hour (9.0 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L007194,2026-09-19 16:26:35,U046,other_city,DEV-NEW-0226,2,Medium,unusual hour (9.1 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007195,2026-09-19 16:27:00,U046,other_city,DEV-NEW-0226,2,Medium,unusual hour (9.1 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007196,2026-09-19 16:27:08,U046,other_city,DEV-NEW-0226,3,High,unusual hour (9.1 h from the user's usual time); burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007197,2026-09-19 16:27:41,U046,other_city,DEV-NEW-0226,3,High,unusual hour (9.1 h from the user's usual time); burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007198,2026-09-19 16:28:18,U046,other_city,DEV-NEW-0226,3,High,unusual hour (9.1 h from the user's usual time); burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007199,2026-09-19 16:28:35,U046,other_city,DEV-NEW-0226,3,High,unusual hour (9.1 h from the user's usual time); burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007200,2026-09-19 16:29:07,U046,other_city,DEV-NEW-0226,3,High,unusual hour (9.1 h from the user's usual time); burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007201,2026-09-19 16:29:21,U046,other_city,DEV-NEW-0226,3,High,unusual hour (9.1 h from the user's usual time); burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007202,2026-09-19 16:29:36,U046,other_city,DEV-NEW-0226,3,High,unusual hour (9.1 h from the user's usual time); burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007203,2026-09-19 16:30:14,U046,other_city,DEV-NEW-0226,3,High,unusual hour (9.1 h from the user's usual time); burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007204,2026-09-19 16:30:45,U046,other_city,DEV-NEW-0226,3,High,unusual hour (9.1 h from the user's usual time); burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,train
+L007222,2026-09-19 18:13:44,U022,other_city,DEV-NEW-0222,1,Low,unusual combination of features (Isolation Forest),1,failed_burst,none,train
+L007223,2026-09-19 18:14:20,U022,other_city,DEV-NEW-0222,2,Medium,burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007224,2026-09-19 18:14:36,U022,other_city,DEV-NEW-0222,2,Medium,burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007225,2026-09-19 18:14:59,U022,other_city,DEV-NEW-0222,2,Medium,burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007226,2026-09-19 18:15:09,U022,other_city,DEV-NEW-0222,2,Medium,burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007227,2026-09-19 18:15:41,U022,other_city,DEV-NEW-0222,2,Medium,burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007228,2026-09-19 18:16:10,U022,other_city,DEV-NEW-0222,2,Medium,burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007229,2026-09-19 18:16:21,U022,other_city,DEV-NEW-0222,2,Medium,burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,train
+L007269,2026-09-19 19:37:41,U034,home_city,DEV-034-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L007379,2026-09-20 03:21:17,U032,vpn,DEV-NEW-0218,2,Medium,unusual hour (7.8 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007380,2026-09-20 03:21:25,U032,vpn,DEV-NEW-0218,2,Medium,unusual hour (7.8 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007381,2026-09-20 03:21:36,U032,vpn,DEV-NEW-0218,3,High,unusual hour (7.8 h from the user's usual time); burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007383,2026-09-20 03:22:09,U032,vpn,DEV-NEW-0218,3,High,unusual hour (7.8 h from the user's usual time); burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007384,2026-09-20 03:22:19,U032,vpn,DEV-NEW-0218,3,High,unusual hour (7.8 h from the user's usual time); burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007385,2026-09-20 03:22:27,U032,vpn,DEV-NEW-0218,3,High,unusual hour (7.8 h from the user's usual time); burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007386,2026-09-20 03:23:06,U032,vpn,DEV-NEW-0218,3,High,unusual hour (7.8 h from the user's usual time); burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007387,2026-09-20 03:23:34,U032,vpn,DEV-NEW-0218,3,High,unusual hour (7.8 h from the user's usual time); burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,train
+L007447,2026-09-20 13:29:10,U045,home_city,DEV-045-1,2,Medium,unusual hour (11.3 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L007515,2026-09-20 19:13:18,U057,home_city,DEV-057-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L007547,2026-09-20 20:17:46,U045,home_city,DEV-045-1,1,Low,unusual hour (5.9 h from the user's usual time),1,unusual_hour,none,train
+L007652,2026-09-21 03:56:20,U033,foreign_unknown,DEV-NEW-0148,2,Medium,unusual hour (8.3 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L007661,2026-09-21 05:46:56,U049,other_city,DEV-NEW-0220,1,Low,unusual combination of features (Isolation Forest),1,failed_burst,none,train
+L007662,2026-09-21 05:47:35,U049,other_city,DEV-NEW-0220,1,Low,unusual combination of features (Isolation Forest),1,failed_burst,none,train
+L007663,2026-09-21 05:47:44,U049,other_city,DEV-NEW-0220,2,Medium,burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007664,2026-09-21 05:48:10,U049,other_city,DEV-NEW-0220,2,Medium,burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007665,2026-09-21 05:48:19,U049,other_city,DEV-NEW-0220,2,Medium,burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007666,2026-09-21 05:48:52,U049,other_city,DEV-NEW-0220,2,Medium,burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L007667,2026-09-21 05:49:03,U049,other_city,DEV-NEW-0220,2,Medium,burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,train
+L007771,2026-09-21 12:39:22,U010,campus,DEV-010-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L007833,2026-09-21 14:31:30,U050,home_city,DEV-050-1,2,Medium,unusual hour (11.1 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L008300,2026-09-22 15:12:01,U044,home_city,DEV-044-1,2,Medium,unusual hour (10.9 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L008394,2026-09-22 19:54:36,U060,home_city,DEV-060-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L008408,2026-09-22 20:33:44,U048,foreign_unknown,DEV-NEW-0177,1,Low,unusual combination of features (Isolation Forest),1,combined,none,train
+L008452,2026-09-23 01:01:10,U026,foreign_unknown,DEV-NEW-0136,1,Low,unusual hour (5.6 h from the user's usual time),1,combined,none,train
+L008463,2026-09-23 02:01:14,U011,campus,DEV-011-1,2,Medium,unusual hour (10.7 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L008474,2026-09-23 04:02:15,U008,campus,DEV-008-1,1,Low,unusual hour (8.3 h from the user's usual time),1,unusual_hour,none,train
+L008485,2026-09-23 05:48:33,U029,campus,DEV-029-1,2,Medium,unusual hour (10.2 h from the user's usual time); also unusual overall (Isolation Forest),0,none,benign_late_night,train
+L008777,2026-09-23 19:17:35,U019,foreign_unknown,DEV-NEW-0157,2,Medium,unusual hour (6.9 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L008797,2026-09-23 20:33:14,U049,home_city,DEV-049-1,1,Low,unusual hour (5.6 h from the user's usual time),1,unusual_hour,none,train
+L008866,2026-09-24 02:54:33,U007,campus,DEV-007-1,1,Low,unusual hour (9.5 h from the user's usual time),1,unusual_hour,none,train
+L009207,2026-09-24 19:32:21,U023,foreign_unknown,DEV-NEW-0192,2,Medium,unusual hour (7.1 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L009222,2026-09-24 20:08:52,U013,foreign_unknown,DEV-NEW-0131,2,Medium,unusual hour (7.5 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L009667,2026-09-25 19:37:50,U022,foreign_unknown,DEV-NEW-0134,2,Medium,unusual hour (6.9 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L009693,2026-09-25 20:31:56,U020,foreign_unknown,DEV-NEW-0178,2,Medium,unusual hour (8.3 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L009698,2026-09-25 20:46:35,U010,campus,DEV-010-1,1,Low,unusual hour (8.1 h from the user's usual time),1,unusual_hour,none,train
+L009752,2026-09-26 01:35:42,U052,foreign_unknown,DEV-NEW-0158,1,Low,unusual combination of features (Isolation Forest),1,combined,none,train
+L009757,2026-09-26 01:53:43,U029,campus,DEV-029-1,1,Low,unusual hour (6.3 h from the user's usual time),1,unusual_hour,none,train
+L009759,2026-09-26 01:56:48,U005,foreign_unknown,DEV-NEW-0200,2,Medium,unusual hour (10.7 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L009765,2026-09-26 02:30:16,U038,home_city,DEV-038-1,1,Low,unusual hour (6.7 h from the user's usual time),1,unusual_hour,none,train
+L009766,2026-09-26 02:45:49,U008,foreign_unknown,DEV-NEW-0204,2,Medium,unusual hour (9.6 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L009774,2026-09-26 03:33:36,U009,campus,DEV-009-1,1,Low,unusual hour (9.0 h from the user's usual time),1,unusual_hour,none,train
+L009780,2026-09-26 04:10:04,U019,campus,DEV-019-1,1,Low,unusual hour (8.2 h from the user's usual time),1,unusual_hour,none,train
+L009782,2026-09-26 04:32:52,U060,foreign_unknown,DEV-NEW-0168,1,Low,unusual combination of features (Isolation Forest),1,combined,none,train
+L009884,2026-09-26 19:45:30,U022,foreign_unknown,DEV-NEW-0175,1,Low,unusual hour (7.0 h from the user's usual time),1,combined,none,train
+L009909,2026-09-26 20:55:41,U010,campus,DEV-010-1,1,Low,unusual hour (8.2 h from the user's usual time),1,unusual_hour,none,train
+L009965,2026-09-27 01:27:46,U009,campus,DEV-009-2,2,Medium,unusual hour (11.1 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L009968,2026-09-27 01:51:15,U019,campus,DEV-019-1,2,Medium,unusual hour (10.5 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L009987,2026-09-27 04:03:51,U055,foreign_unknown,DEV-NEW-0183,1,Low,unusual combination of features (Isolation Forest),1,combined,none,train
+L009989,2026-09-27 04:14:00,U009,foreign_unknown,DEV-NEW-0201,2,Medium,unusual hour (8.4 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L009991,2026-09-27 04:44:10,U027,home_city,DEV-027-1,2,Medium,unusual hour (9.2 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L010041,2026-09-27 16:43:23,U050,vpn,DEV-NEW-0224,2,Medium,unusual hour (8.9 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010042,2026-09-27 16:43:38,U050,vpn,DEV-NEW-0224,2,Medium,unusual hour (8.9 h from the user's usual time); also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010043,2026-09-27 16:43:43,U050,vpn,DEV-NEW-0224,3,High,unusual hour (8.9 h from the user's usual time); burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010044,2026-09-27 16:43:52,U050,vpn,DEV-NEW-0224,3,High,unusual hour (8.9 h from the user's usual time); burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010046,2026-09-27 16:44:18,U050,vpn,DEV-NEW-0224,3,High,unusual hour (8.8 h from the user's usual time); burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010047,2026-09-27 16:44:47,U050,vpn,DEV-NEW-0224,3,High,unusual hour (8.8 h from the user's usual time); burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010048,2026-09-27 16:44:59,U050,vpn,DEV-NEW-0224,3,High,unusual hour (8.8 h from the user's usual time); burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010049,2026-09-27 16:45:38,U050,vpn,DEV-NEW-0224,3,High,unusual hour (8.8 h from the user's usual time); burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010050,2026-09-27 16:46:16,U050,vpn,DEV-NEW-0224,3,High,unusual hour (8.8 h from the user's usual time); burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010051,2026-09-27 16:46:48,U050,vpn,DEV-NEW-0224,3,High,unusual hour (8.8 h from the user's usual time); burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010052,2026-09-27 16:47:01,U050,vpn,DEV-NEW-0224,3,High,unusual hour (8.8 h from the user's usual time); burst of 11 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010053,2026-09-27 16:47:36,U050,vpn,DEV-NEW-0224,3,High,unusual hour (8.8 h from the user's usual time); burst of 12 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010205,2026-09-28 02:44:47,U040,home_city,DEV-040-1,1,Low,unusual hour (7.3 h from the user's usual time),0,none,benign_late_night,train
+L010397,2026-09-28 13:18:36,U011,home_city,DEV-011-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L010638,2026-09-29 06:05:11,U036,foreign_unknown,DEV-NEW-0182,2,Medium,unusual hour (10.5 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L010658,2026-09-29 08:57:54,U054,vpn,DEV-NEW-0219,1,Low,unusual combination of features (Isolation Forest),1,failed_burst,none,train
+L010659,2026-09-29 08:58:08,U054,vpn,DEV-NEW-0219,2,Medium,burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010660,2026-09-29 08:58:18,U054,vpn,DEV-NEW-0219,2,Medium,burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010661,2026-09-29 08:58:49,U054,vpn,DEV-NEW-0219,2,Medium,burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010662,2026-09-29 08:59:17,U054,vpn,DEV-NEW-0219,2,Medium,burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010663,2026-09-29 08:59:22,U054,vpn,DEV-NEW-0219,2,Medium,burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,train
+L010819,2026-09-29 13:43:20,U037,public_wifi,DEV-037-1,1,Low,unusual hour (5.9 h from the user's usual time),1,unusual_hour,none,train
+L010905,2026-09-29 16:39:59,U053,home_city,DEV-053-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,train
+L010980,2026-09-29 20:33:22,U024,campus,DEV-024-1,1,Low,unusual hour (8.0 h from the user's usual time),1,unusual_hour,none,train
+L011059,2026-09-30 02:43:35,U015,campus,DEV-015-1,2,Medium,unusual hour (10.0 h from the user's usual time); also unusual overall (Isolation Forest),0,none,benign_late_night,train
+L011068,2026-09-30 03:23:50,U014,home_city,DEV-014-1,2,Medium,unusual hour (9.0 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L011087,2026-09-30 05:53:11,U036,home_city,DEV-036-2,2,Medium,unusual hour (10.3 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L011089,2026-09-30 06:49:40,U037,home_city,DEV-037-1,2,Medium,unusual hour (11.2 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,train
+L011154,2026-09-30 11:04:37,U048,home_city,DEV-048-1,1,Low,unusual hour (8.9 h from the user's usual time),1,unusual_hour,none,train
+L011513,2026-10-01 02:51:24,U004,campus,DEV-004-1,1,Low,unusual hour (9.7 h from the user's usual time),1,unusual_hour,none,train
+L011515,2026-10-01 03:07:04,U038,home_city,DEV-038-1,1,Low,unusual hour (7.3 h from the user's usual time),1,unusual_hour,none,train
+L011755,2026-10-01 15:08:06,U050,foreign_unknown,DEV-NEW-0205,2,Medium,unusual hour (10.4 h from the user's usual time); also unusual overall (Isolation Forest),1,combined,none,train
+L011832,2026-10-01 19:35:17,U024,campus,DEV-024-1,1,Low,unusual hour (7.0 h from the user's usual time),1,unusual_hour,none,train
+L011851,2026-10-01 20:21:34,U004,campus,DEV-004-1,1,Low,unusual hour (7.8 h from the user's usual time),1,unusual_hour,none,train
+L011902,2026-10-02 02:19:37,U002,campus,DEV-002-1,2,Medium,unusual hour (10.2 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,validation
+L011907,2026-10-02 02:45:51,U030,foreign_unknown,DEV-NEW-0184,4,High,unusual hour (7.4 h from the user's usual time); new device; rare location (foreign_unknown); also unusual overall (Isolation Forest),1,combined,none,validation
+L011908,2026-10-02 02:50:38,U046,foreign_unknown,DEV-046-1,1,Low,rare location (foreign_unknown),1,location_change,none,validation
+L011917,2026-10-02 03:56:39,U019,campus,DEV-019-1,1,Low,unusual hour (8.4 h from the user's usual time),1,unusual_hour,none,validation
+L011918,2026-10-02 04:07:36,U031,home_city,DEV-031-1,1,Low,unusual hour (8.7 h from the user's usual time),1,unusual_hour,none,validation
+L011928,2026-10-02 06:09:17,U012,campus,DEV-012-1,1,Low,unusual hour (6.3 h from the user's usual time),1,unusual_hour,none,validation
+L011953,2026-10-02 09:27:26,U043,foreign_unknown,DEV-NEW-0164,4,High,unusual hour (7.7 h from the user's usual time); new device; rare location (foreign_unknown); also unusual overall (Isolation Forest),1,combined,none,validation
+L011994,2026-10-02 11:00:15,U022,home_city,DEV-NEW-0027,1,Low,new device,1,new_device,none,validation
+L012065,2026-10-02 12:40:54,U012,campus,DEV-NEW-0011,1,Low,new device,1,new_device,none,validation
+L012254,2026-10-02 20:37:55,U009,campus,DEV-009-2,1,Low,unusual hour (8.0 h from the user's usual time),1,unusual_hour,none,validation
+L012259,2026-10-02 20:53:07,U036,vpn,DEV-NEW-0117,1,Low,new device,1,new_device,none,validation
+L012266,2026-10-02 21:24:50,U021,other_city,DEV-NEW-0231,4,High,unusual hour (9.0 h from the user's usual time); new device; rare location (other_city); also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012267,2026-10-02 21:25:29,U021,other_city,DEV-NEW-0231,4,High,unusual hour (9.0 h from the user's usual time); new device; rare location (other_city); also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012268,2026-10-02 21:26:04,U021,other_city,DEV-NEW-0231,5,High,unusual hour (9.1 h from the user's usual time); new device; rare location (other_city); burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012269,2026-10-02 21:26:38,U021,other_city,DEV-NEW-0231,5,High,unusual hour (9.1 h from the user's usual time); new device; rare location (other_city); burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012270,2026-10-02 21:26:46,U021,other_city,DEV-NEW-0231,5,High,unusual hour (9.1 h from the user's usual time); new device; rare location (other_city); burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012271,2026-10-02 21:27:12,U021,other_city,DEV-NEW-0231,5,High,unusual hour (9.1 h from the user's usual time); new device; rare location (other_city); burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012272,2026-10-02 21:27:21,U021,other_city,DEV-NEW-0231,5,High,unusual hour (9.1 h from the user's usual time); new device; rare location (other_city); burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012273,2026-10-02 21:27:42,U021,other_city,DEV-NEW-0231,5,High,unusual hour (9.1 h from the user's usual time); new device; rare location (other_city); burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012274,2026-10-02 21:28:10,U021,other_city,DEV-NEW-0231,5,High,unusual hour (9.1 h from the user's usual time); new device; rare location (other_city); burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012275,2026-10-02 21:28:41,U021,other_city,DEV-NEW-0231,5,High,unusual hour (9.1 h from the user's usual time); new device; rare location (other_city); burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012276,2026-10-02 21:28:49,U021,other_city,DEV-NEW-0231,5,High,unusual hour (9.1 h from the user's usual time); new device; rare location (other_city); burst of 11 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012277,2026-10-02 21:28:56,U021,other_city,DEV-NEW-0231,5,High,unusual hour (9.1 h from the user's usual time); new device; rare location (other_city); burst of 12 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012278,2026-10-02 21:29:25,U021,other_city,DEV-NEW-0231,5,High,unusual hour (9.1 h from the user's usual time); new device; rare location (other_city); burst of 12 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,validation
+L012296,2026-10-02 23:07:18,U048,home_city,DEV-NEW-0063,1,Low,new device,1,new_device,none,validation
+L012363,2026-10-03 08:04:52,U012,other_city,DEV-012-1,1,Low,rare location (other_city),0,none,benign_travel,validation
+L012374,2026-10-03 11:49:10,U050,home_city,DEV-050-1,1,Low,unusual hour (10.2 h from the user's usual time),1,unusual_hour,none,validation
+L012379,2026-10-03 12:46:42,U012,other_city,DEV-012-1,1,Low,rare location (other_city),0,none,benign_travel,validation
+L012381,2026-10-03 13:06:44,U015,campus,DEV-NEW-0125,1,Low,new device,1,new_device,none,validation
+L012383,2026-10-03 15:26:05,U049,home_city,DEV-049-1,2,Medium,unusual hour (10.7 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,validation
+L012442,2026-10-03 19:21:39,U030,campus,DEV-NEW-0120,1,Low,new device,1,new_device,none,validation
+L012474,2026-10-03 20:38:14,U024,foreign_unknown,DEV-NEW-0169,3,High,unusual hour (8.0 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,combined,none,validation
+L012524,2026-10-04 02:56:40,U027,home_city,DEV-027-1,1,Low,unusual hour (7.4 h from the user's usual time),1,unusual_hour,none,validation
+L012548,2026-10-04 10:36:59,U024,campus,DEV-NEW-0031,1,Low,new device,1,new_device,none,validation
+L012552,2026-10-04 10:49:54,U032,vpn,DEV-NEW-0216,3,High,unusual hour (8.8 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012553,2026-10-04 10:50:12,U032,vpn,DEV-NEW-0216,3,High,unusual hour (8.7 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012554,2026-10-04 10:50:35,U032,vpn,DEV-NEW-0216,4,High,unusual hour (8.7 h from the user's usual time); new device; burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012555,2026-10-04 10:51:05,U032,vpn,DEV-NEW-0216,4,High,unusual hour (8.7 h from the user's usual time); new device; burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012556,2026-10-04 10:51:15,U032,vpn,DEV-NEW-0216,4,High,unusual hour (8.7 h from the user's usual time); new device; burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L012563,2026-10-04 11:44:51,U021,campus,DEV-NEW-0069,1,Low,new device,1,new_device,none,validation
+L012567,2026-10-04 12:26:48,U012,other_city,DEV-012-1,1,Low,rare location (other_city),0,none,benign_travel,validation
+L012569,2026-10-04 12:34:19,U012,other_city,DEV-012-1,1,Low,rare location (other_city),0,none,benign_travel,validation
+L012570,2026-10-04 12:39:15,U012,other_city,DEV-012-1,1,Low,rare location (other_city),0,none,benign_travel,validation
+L012575,2026-10-04 13:46:24,U054,home_city,DEV-054-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,validation
+L012576,2026-10-04 13:51:47,U028,foreign_unknown,DEV-NEW-0133,4,High,unusual hour (5.7 h from the user's usual time); new device; rare location (foreign_unknown); also unusual overall (Isolation Forest),1,combined,none,validation
+L012578,2026-10-04 13:59:18,U014,campus,DEV-NEW-0088,1,Low,new device,1,new_device,none,validation
+L012583,2026-10-04 14:35:49,U016,branch_office,DEV-NEW-0045,1,Low,new device,1,new_device,none,validation
+L012585,2026-10-04 15:01:20,U060,home_city,DEV-NEW-0029,1,Low,new device,1,new_device,none,validation
+L012600,2026-10-04 16:43:52,U012,other_city,DEV-012-1,1,Low,rare location (other_city),0,none,benign_travel,validation
+L012625,2026-10-04 18:02:46,U034,home_city,DEV-NEW-0038,1,Low,new device,1,new_device,none,validation
+L012629,2026-10-04 18:25:11,U029,foreign_unknown,DEV-029-1,1,Low,rare location (foreign_unknown),1,location_change,none,validation
+L012737,2026-10-05 01:31:04,U031,foreign_unknown,DEV-NEW-0202,2,Medium,unusual hour (6.1 h from the user's usual time); new device,1,combined,none,validation
+L012765,2026-10-05 04:35:07,U022,campus,DEV-022-1,1,Low,unusual hour (8.1 h from the user's usual time),1,unusual_hour,none,validation
+L012773,2026-10-05 07:00:49,U059,public_wifi,DEV-059-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,validation
+L012780,2026-10-05 08:14:19,U012,other_city,DEV-012-1,1,Low,rare location (other_city),0,none,benign_travel,validation
+L012882,2026-10-05 12:22:37,U021,vpn,DEV-021-2,1,Low,unusual combination of features (Isolation Forest),0,none,none,validation
+L012955,2026-10-05 14:37:15,U023,campus,DEV-NEW-0021,1,Low,new device,1,new_device,none,validation
+L012985,2026-10-05 16:13:27,U012,other_city,DEV-012-1,1,Low,rare location (other_city),0,none,benign_travel,validation
+L013037,2026-10-05 18:51:56,U026,campus,DEV-026-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,validation
+L013045,2026-10-05 19:22:08,U048,foreign_unknown,DEV-NEW-0176,3,High,unusual hour (6.8 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,combined,none,validation
+L013072,2026-10-05 20:36:22,U045,foreign_unknown,DEV-NEW-0193,1,Low,new device,1,combined,none,validation
+L013120,2026-10-05 23:15:28,U011,other_city,DEV-NEW-0215,4,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013121,2026-10-05 23:15:36,U011,other_city,DEV-NEW-0215,4,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013122,2026-10-05 23:16:15,U011,other_city,DEV-NEW-0215,5,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013123,2026-10-05 23:16:36,U011,other_city,DEV-NEW-0215,5,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013124,2026-10-05 23:17:08,U011,other_city,DEV-NEW-0215,5,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013125,2026-10-05 23:17:24,U011,other_city,DEV-NEW-0215,5,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013126,2026-10-05 23:17:54,U011,other_city,DEV-NEW-0215,5,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013127,2026-10-05 23:18:33,U011,other_city,DEV-NEW-0215,5,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013128,2026-10-05 23:18:59,U011,other_city,DEV-NEW-0215,5,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013129,2026-10-05 23:19:04,U011,other_city,DEV-NEW-0215,5,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013130,2026-10-05 23:19:13,U011,other_city,DEV-NEW-0215,5,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); burst of 11 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013131,2026-10-05 23:19:19,U011,other_city,DEV-NEW-0215,5,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); burst of 12 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013132,2026-10-05 23:19:57,U011,other_city,DEV-NEW-0215,5,High,unusual hour (10.6 h from the user's usual time); new device; rare location (other_city); burst of 13 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013197,2026-10-06 06:40:02,U003,foreign_unknown,DEV-NEW-0163,2,Medium,unusual hour (5.8 h from the user's usual time); new device,1,combined,none,validation
+L013200,2026-10-06 08:00:00,U022,campus,DEV-NEW-0047,1,Low,new device,1,new_device,none,validation
+L013301,2026-10-06 11:57:52,U021,campus,DEV-021-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,validation
+L013364,2026-10-06 13:39:59,U009,campus,DEV-NEW-0098,1,Low,new device,1,new_device,none,validation
+L013529,2026-10-06 20:34:05,U040,home_city,DEV-NEW-0030,1,Low,new device,1,new_device,none,validation
+L013561,2026-10-06 22:19:50,U030,other_city,DEV-030-1,1,Low,rare location (other_city),1,location_change,none,validation
+L013587,2026-10-07 01:00:35,U008,other_city,DEV-NEW-0228,4,High,unusual hour (11.4 h from the user's usual time); new device; rare location (other_city); also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013588,2026-10-07 01:01:04,U008,other_city,DEV-NEW-0228,4,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013589,2026-10-07 01:01:30,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013590,2026-10-07 01:01:55,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013591,2026-10-07 01:02:06,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013592,2026-10-07 01:02:42,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013593,2026-10-07 01:03:00,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013594,2026-10-07 01:03:16,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013595,2026-10-07 01:03:32,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013596,2026-10-07 01:04:08,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013597,2026-10-07 01:04:42,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 11 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013598,2026-10-07 01:05:08,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 12 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013599,2026-10-07 01:05:39,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 13 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013600,2026-10-07 01:05:48,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 14 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013601,2026-10-07 01:06:09,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 15 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L013602,2026-10-07 01:06:28,U008,other_city,DEV-NEW-0228,5,High,unusual hour (11.3 h from the user's usual time); new device; rare location (other_city); burst of 15 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,validation
+L013613,2026-10-07 01:40:45,U019,campus,DEV-019-1,2,Medium,unusual hour (10.7 h from the user's usual time); also unusual overall (Isolation Forest),0,none,benign_late_night,validation
+L013617,2026-10-07 01:50:22,U040,foreign_unknown,DEV-NEW-0166,3,High,unusual hour (6.4 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,combined,none,validation
+L013640,2026-10-07 05:23:26,U028,foreign_unknown,DEV-NEW-0179,4,High,unusual hour (9.8 h from the user's usual time); new device; rare location (foreign_unknown); also unusual overall (Isolation Forest),1,combined,none,validation
+L013644,2026-10-07 06:12:21,U014,foreign_unknown,DEV-NEW-0135,2,Medium,unusual hour (6.2 h from the user's usual time); new device,1,combined,none,validation
+L013662,2026-10-07 08:44:38,U041,home_city,DEV-041-1,1,Low,unusual hour (7.1 h from the user's usual time),1,unusual_hour,none,validation
+L013709,2026-10-07 10:36:20,U025,campus,DEV-NEW-0106,1,Low,new device,1,new_device,none,validation
+L013756,2026-10-07 11:51:42,U041,home_city,DEV-041-1,2,Medium,unusual hour (10.2 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,validation
+L013802,2026-10-07 12:46:17,U009,campus,DEV-NEW-0103,1,Low,new device,1,new_device,none,validation
+L013810,2026-10-07 12:55:33,U011,public_wifi,DEV-011-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,validation
+L013856,2026-10-07 14:01:42,U050,home_city,DEV-050-1,2,Medium,unusual hour (11.6 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,validation
+L013864,2026-10-07 14:19:19,U004,campus,DEV-NEW-0102,1,Low,new device,1,new_device,none,validation
+L013902,2026-10-07 15:33:26,U008,campus,DEV-NEW-0112,1,Low,new device,1,new_device,none,validation
+L014032,2026-10-07 22:45:23,U045,home_city,DEV-NEW-0113,1,Low,new device,1,new_device,none,validation
+L014083,2026-10-08 03:39:05,U034,campus,DEV-034-1,2,Medium,unusual hour (8.0 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,validation
+L014091,2026-10-08 04:24:03,U017,foreign_unknown,DEV-NEW-0197,3,High,unusual hour (8.4 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,combined,none,validation
+L014105,2026-10-08 07:51:04,U057,vpn,DEV-NEW-0012,1,Low,new device,1,new_device,none,validation
+L014193,2026-10-08 11:47:46,U004,campus,DEV-004-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,validation
+L014195,2026-10-08 11:49:51,U049,foreign_unknown,DEV-NEW-0147,3,High,unusual hour (9.7 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,combined,none,validation
+L014213,2026-10-08 12:15:00,U008,campus,DEV-008-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,validation
+L014256,2026-10-08 13:23:04,U003,vpn,DEV-NEW-0232,2,Medium,new device; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L014257,2026-10-08 13:23:25,U003,vpn,DEV-NEW-0232,2,Medium,new device; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L014258,2026-10-08 13:23:52,U003,vpn,DEV-NEW-0232,3,High,new device; burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L014260,2026-10-08 13:24:21,U003,vpn,DEV-NEW-0232,3,High,new device; burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L014262,2026-10-08 13:24:44,U003,vpn,DEV-NEW-0232,3,High,new device; burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L014263,2026-10-08 13:24:52,U003,vpn,DEV-NEW-0232,3,High,new device; burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,validation
+L014302,2026-10-08 14:42:47,U032,foreign_unknown,DEV-NEW-0174,2,Medium,new device; rare location (foreign_unknown),1,combined,none,validation
+L014356,2026-10-08 17:52:02,U051,home_city,DEV-051-3,1,Low,unusual combination of features (Isolation Forest),0,none,none,validation
+L014430,2026-10-08 21:23:47,U028,other_city,DEV-028-1,1,Low,rare location (other_city),1,location_change,none,validation
+L014494,2026-10-09 03:08:59,U049,home_city,DEV-NEW-0115,1,Low,new device,1,new_device,none,test
+L014517,2026-10-09 06:14:23,U037,public_wifi,DEV-037-1,2,Medium,unusual hour (10.6 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,test
+L014546,2026-10-09 09:38:00,U049,home_city,DEV-049-1,1,Low,unusual hour (7.5 h from the user's usual time),1,unusual_hour,none,test
+L014551,2026-10-09 09:46:35,U041,foreign_unknown,DEV-NEW-0186,3,High,unusual hour (8.1 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,combined,none,test
+L014570,2026-10-09 10:29:28,U028,foreign_unknown,DEV-NEW-0233,4,High,unusual hour (9.1 h from the user's usual time); new device; rare location (foreign_unknown); also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014571,2026-10-09 10:29:52,U028,foreign_unknown,DEV-NEW-0233,4,High,unusual hour (9.1 h from the user's usual time); new device; rare location (foreign_unknown); also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014572,2026-10-09 10:30:02,U028,foreign_unknown,DEV-NEW-0233,5,High,unusual hour (9.0 h from the user's usual time); new device; rare location (foreign_unknown); burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014573,2026-10-09 10:30:38,U028,foreign_unknown,DEV-NEW-0233,5,High,unusual hour (9.0 h from the user's usual time); new device; rare location (foreign_unknown); burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014574,2026-10-09 10:31:17,U028,foreign_unknown,DEV-NEW-0233,5,High,unusual hour (9.0 h from the user's usual time); new device; rare location (foreign_unknown); burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014576,2026-10-09 10:31:44,U028,foreign_unknown,DEV-NEW-0233,5,High,unusual hour (9.0 h from the user's usual time); new device; rare location (foreign_unknown); burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014577,2026-10-09 10:32:18,U028,foreign_unknown,DEV-NEW-0233,5,High,unusual hour (9.0 h from the user's usual time); new device; rare location (foreign_unknown); burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014578,2026-10-09 10:32:44,U028,foreign_unknown,DEV-NEW-0233,5,High,unusual hour (9.0 h from the user's usual time); new device; rare location (foreign_unknown); burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014580,2026-10-09 10:33:23,U028,foreign_unknown,DEV-NEW-0233,5,High,unusual hour (9.0 h from the user's usual time); new device; rare location (foreign_unknown); burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014581,2026-10-09 10:33:30,U028,foreign_unknown,DEV-NEW-0233,5,High,unusual hour (9.0 h from the user's usual time); new device; rare location (foreign_unknown); burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014582,2026-10-09 10:34:05,U028,foreign_unknown,DEV-NEW-0233,5,High,unusual hour (9.0 h from the user's usual time); new device; rare location (foreign_unknown); burst of 11 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014583,2026-10-09 10:34:41,U028,foreign_unknown,DEV-NEW-0233,5,High,unusual hour (9.0 h from the user's usual time); new device; rare location (foreign_unknown); burst of 12 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014584,2026-10-09 10:35:11,U028,foreign_unknown,DEV-NEW-0233,5,High,unusual hour (9.0 h from the user's usual time); new device; rare location (foreign_unknown); burst of 13 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L014585,2026-10-09 10:35:28,U028,foreign_unknown,DEV-NEW-0233,5,High,unusual hour (9.0 h from the user's usual time); new device; rare location (foreign_unknown); burst of 13 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,test
+L014739,2026-10-09 14:07:59,U011,campus,DEV-NEW-0042,1,Low,new device,1,new_device,none,test
+L014763,2026-10-09 15:11:57,U011,campus,DEV-011-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,test
+L014865,2026-10-09 19:03:09,U024,campus,DEV-024-1,1,Low,unusual hour (6.5 h from the user's usual time),1,unusual_hour,none,test
+L014871,2026-10-09 19:18:41,U009,foreign_unknown,DEV-NEW-0181,3,High,unusual hour (6.7 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,combined,none,test
+L014966,2026-10-10 01:04:35,U056,foreign_unknown,DEV-NEW-0149,1,Low,new device,1,combined,none,test
+L015014,2026-10-10 09:27:33,U024,campus,DEV-NEW-0014,1,Low,new device,1,new_device,none,test
+L015017,2026-10-10 10:33:30,U004,public_wifi,DEV-NEW-0009,1,Low,new device,1,new_device,none,test
+L015024,2026-10-10 11:45:34,U043,home_city,DEV-043-1,2,Medium,unusual hour (10.0 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,test
+L015025,2026-10-10 11:54:15,U010,foreign_unknown,DEV-010-1,1,Low,rare location (foreign_unknown),1,location_change,none,test
+L015029,2026-10-10 12:37:52,U025,other_city,DEV-025-1,1,Low,rare location (other_city),1,location_change,none,test
+L015040,2026-10-10 14:33:30,U058,public_wifi,DEV-NEW-0077,1,Low,new device,1,new_device,none,test
+L015075,2026-10-10 18:44:26,U035,home_city,DEV-NEW-0107,1,Low,new device,1,new_device,none,test
+L015083,2026-10-10 19:15:10,U048,home_city,DEV-048-1,1,Low,unusual hour (6.9 h from the user's usual time),1,unusual_hour,none,test
+L015128,2026-10-10 22:11:59,U027,home_city,DEV-NEW-0032,1,Low,new device,1,new_device,none,test
+L015212,2026-10-11 09:35:48,U011,vpn,DEV-NEW-0056,1,Low,new device,1,new_device,none,test
+L015245,2026-10-11 15:27:24,U022,campus,DEV-NEW-0043,1,Low,new device,1,new_device,none,test
+L015260,2026-10-11 16:47:31,U037,home_city,DEV-NEW-0003,1,Low,new device,0,none,benign_new_phone,test
+L015312,2026-10-11 19:38:16,U037,vpn,DEV-NEW-0003,1,Low,new device,0,none,benign_new_phone,test
+L015315,2026-10-11 19:48:58,U037,vpn,DEV-NEW-0003,1,Low,new device,0,none,benign_new_phone,test
+L015335,2026-10-11 20:32:07,U010,campus,DEV-010-1,1,Low,unusual hour (7.8 h from the user's usual time),1,unusual_hour,none,test
+L015385,2026-10-12 01:21:58,U043,foreign_unknown,DEV-043-1,1,Low,rare location (foreign_unknown),1,location_change,none,test
+L015389,2026-10-12 01:37:34,U023,campus,DEV-023-1,2,Medium,unusual hour (10.8 h from the user's usual time); also unusual overall (Isolation Forest),0,none,benign_late_night,test
+L015396,2026-10-12 02:26:25,U011,campus,DEV-011-1,2,Medium,unusual hour (10.2 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,test
+L015412,2026-10-12 04:13:16,U018,campus,DEV-018-1,1,Low,unusual hour (8.2 h from the user's usual time),1,unusual_hour,none,test
+L015443,2026-10-12 08:25:46,U043,home_city,DEV-043-1,1,Low,unusual hour (6.6 h from the user's usual time),1,unusual_hour,none,test
+L015631,2026-10-12 13:57:33,U037,public_wifi,DEV-037-1,1,Low,unusual hour (5.6 h from the user's usual time),1,unusual_hour,none,test
+L015758,2026-10-12 19:46:30,U026,vpn,DEV-NEW-0025,1,Low,new device,1,new_device,none,test
+L015759,2026-10-12 19:48:46,U018,campus,DEV-018-1,1,Low,unusual hour (7.4 h from the user's usual time),1,unusual_hour,none,test
+L015781,2026-10-12 20:42:48,U011,foreign_unknown,DEV-NEW-0171,3,High,unusual hour (8.0 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,combined,none,test
+L015836,2026-10-13 00:29:31,U040,other_city,DEV-NEW-0213,4,High,unusual hour (5.1 h from the user's usual time); new device; rare location (other_city); also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015837,2026-10-13 00:29:57,U040,other_city,DEV-NEW-0213,4,High,unusual hour (5.1 h from the user's usual time); new device; rare location (other_city); also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015838,2026-10-13 00:30:15,U040,other_city,DEV-NEW-0213,5,High,unusual hour (5.1 h from the user's usual time); new device; rare location (other_city); burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015839,2026-10-13 00:30:51,U040,other_city,DEV-NEW-0213,5,High,unusual hour (5.1 h from the user's usual time); new device; rare location (other_city); burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015840,2026-10-13 00:31:24,U040,other_city,DEV-NEW-0213,5,High,unusual hour (5.1 h from the user's usual time); new device; rare location (other_city); burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015841,2026-10-13 00:31:58,U040,other_city,DEV-NEW-0213,5,High,unusual hour (5.1 h from the user's usual time); new device; rare location (other_city); burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015842,2026-10-13 00:32:26,U040,other_city,DEV-NEW-0213,5,High,unusual hour (5.1 h from the user's usual time); new device; rare location (other_city); burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015843,2026-10-13 00:32:51,U040,other_city,DEV-NEW-0213,5,High,unusual hour (5.1 h from the user's usual time); new device; rare location (other_city); burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015844,2026-10-13 00:33:13,U040,other_city,DEV-NEW-0213,5,High,unusual hour (5.1 h from the user's usual time); new device; rare location (other_city); burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015845,2026-10-13 00:33:38,U040,other_city,DEV-NEW-0213,5,High,unusual hour (5.1 h from the user's usual time); new device; rare location (other_city); burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,test
+L015871,2026-10-13 02:13:48,U048,home_city,DEV-048-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,test
+L015889,2026-10-13 04:28:27,U029,foreign_unknown,DEV-NEW-0185,4,High,unusual hour (8.9 h from the user's usual time); new device; rare location (foreign_unknown); also unusual overall (Isolation Forest),1,combined,none,test
+L015899,2026-10-13 06:20:46,U033,campus,DEV-033-1,2,Medium,unusual hour (10.7 h from the user's usual time); also unusual overall (Isolation Forest),0,none,benign_late_night,test
+L015900,2026-10-13 07:10:19,U015,other_city,DEV-NEW-0210,2,Medium,new device; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015901,2026-10-13 07:10:48,U015,other_city,DEV-NEW-0210,2,Medium,new device; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015902,2026-10-13 07:11:22,U015,other_city,DEV-NEW-0210,3,High,new device; burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015903,2026-10-13 07:11:43,U015,other_city,DEV-NEW-0210,3,High,new device; burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015904,2026-10-13 07:11:53,U015,other_city,DEV-NEW-0210,3,High,new device; burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015905,2026-10-13 07:12:05,U015,other_city,DEV-NEW-0210,3,High,new device; burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015906,2026-10-13 07:12:24,U015,other_city,DEV-NEW-0210,3,High,new device; burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015907,2026-10-13 07:12:35,U015,other_city,DEV-NEW-0210,3,High,new device; burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015908,2026-10-13 07:12:52,U015,other_city,DEV-NEW-0210,3,High,new device; burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015909,2026-10-13 07:13:29,U015,other_city,DEV-NEW-0210,3,High,new device; burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015910,2026-10-13 07:13:42,U015,other_city,DEV-NEW-0210,3,High,new device; burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,test
+L015912,2026-10-13 07:28:35,U037,vpn,DEV-NEW-0230,3,High,unusual hour (11.9 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015913,2026-10-13 07:28:55,U037,vpn,DEV-NEW-0230,3,High,unusual hour (11.9 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015914,2026-10-13 07:29:24,U037,vpn,DEV-NEW-0230,4,High,unusual hour (11.9 h from the user's usual time); new device; burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015915,2026-10-13 07:29:57,U037,vpn,DEV-NEW-0230,4,High,unusual hour (11.9 h from the user's usual time); new device; burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015916,2026-10-13 07:30:36,U037,vpn,DEV-NEW-0230,4,High,unusual hour (11.9 h from the user's usual time); new device; burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015917,2026-10-13 07:31:13,U037,vpn,DEV-NEW-0230,4,High,unusual hour (11.9 h from the user's usual time); new device; burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015918,2026-10-13 07:31:32,U037,vpn,DEV-NEW-0230,4,High,unusual hour (11.9 h from the user's usual time); new device; burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015919,2026-10-13 07:31:37,U037,vpn,DEV-NEW-0230,4,High,unusual hour (11.9 h from the user's usual time); new device; burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015920,2026-10-13 07:31:44,U037,vpn,DEV-NEW-0230,4,High,unusual hour (11.9 h from the user's usual time); new device; burst of 9 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015921,2026-10-13 07:32:10,U037,vpn,DEV-NEW-0230,4,High,unusual hour (11.9 h from the user's usual time); new device; burst of 10 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015922,2026-10-13 07:32:28,U037,vpn,DEV-NEW-0230,4,High,unusual hour (11.9 h from the user's usual time); new device; burst of 11 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015923,2026-10-13 07:32:33,U037,vpn,DEV-NEW-0230,4,High,unusual hour (11.9 h from the user's usual time); new device; burst of 12 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015924,2026-10-13 07:32:53,U037,vpn,DEV-NEW-0230,4,High,unusual hour (11.9 h from the user's usual time); new device; burst of 13 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015925,2026-10-13 07:33:16,U037,vpn,DEV-NEW-0230,4,High,unusual hour (12.0 h from the user's usual time); new device; burst of 14 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015926,2026-10-13 07:33:44,U037,vpn,DEV-NEW-0230,4,High,unusual hour (12.0 h from the user's usual time); new device; burst of 15 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L015948,2026-10-13 09:05:24,U045,foreign_unknown,DEV-NEW-0199,3,High,unusual hour (6.9 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,combined,none,test
+L016107,2026-10-13 12:51:36,U025,branch_office,DEV-025-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,test
+L016190,2026-10-13 15:02:41,U021,campus,DEV-NEW-0087,1,Low,new device,1,new_device,none,test
+L016218,2026-10-13 16:30:33,U038,foreign_unknown,DEV-038-1,2,Medium,rare location (foreign_unknown); also unusual overall (Isolation Forest),1,location_change,none,test
+L016222,2026-10-13 16:53:09,U030,home_city,DEV-NEW-0016,1,Low,new device,1,new_device,none,test
+L016233,2026-10-13 17:25:54,U036,home_city,DEV-NEW-0007,1,Low,new device,0,none,benign_new_phone,test
+L016299,2026-10-13 20:05:28,U036,home_city,DEV-NEW-0007,1,Low,new device,0,none,benign_new_phone,test
+L016304,2026-10-13 20:19:26,U039,home_city,DEV-NEW-0037,1,Low,new device,1,new_device,none,test
+L016307,2026-10-13 20:30:46,U036,home_city,DEV-NEW-0007,1,Low,new device,0,none,benign_new_phone,test
+L016351,2026-10-13 23:17:46,U033,home_city,DEV-NEW-0036,1,Low,new device,1,new_device,none,test
+L016371,2026-10-14 01:53:05,U019,home_city,DEV-019-1,2,Medium,unusual hour (10.5 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,test
+L016374,2026-10-14 02:05:27,U038,campus,DEV-038-1,1,Low,unusual hour (6.3 h from the user's usual time),1,unusual_hour,none,test
+L016386,2026-10-14 04:07:26,U033,foreign_unknown,DEV-NEW-0143,3,High,unusual hour (8.5 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,combined,none,test
+L016606,2026-10-14 14:34:29,U032,foreign_unknown,DEV-NEW-0146,2,Medium,new device; rare location (foreign_unknown),1,combined,none,test
+L016608,2026-10-14 14:36:20,U012,campus,DEV-NEW-0049,1,Low,new device,1,new_device,none,test
+L016620,2026-10-14 15:02:10,U041,home_city,DEV-041-1,2,Medium,unusual hour (10.6 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,test
+L016629,2026-10-14 15:25:46,U045,home_city,DEV-045-1,2,Medium,unusual hour (10.7 h from the user's usual time); also unusual overall (Isolation Forest),1,unusual_hour,none,test
+L016633,2026-10-14 15:41:42,U010,campus,DEV-NEW-0040,1,Low,new device,1,new_device,none,test
+L016766,2026-10-14 20:10:17,U038,other_city,DEV-038-1,1,Low,rare location (other_city),1,location_change,none,test
+L016783,2026-10-14 21:06:42,U031,home_city,DEV-NEW-0121,1,Low,new device,1,new_device,none,test
+L016803,2026-10-14 22:17:25,U053,home_city,DEV-NEW-0096,1,Low,new device,1,new_device,none,test
+L016836,2026-10-15 01:38:28,U044,home_city,DEV-NEW-0006,1,Low,new device,0,none,benign_new_phone,test
+L016844,2026-10-15 02:31:31,U044,home_city,DEV-NEW-0006,1,Low,new device,0,none,benign_new_phone,test
+L016863,2026-10-15 05:27:45,U048,home_city,DEV-NEW-0080,1,Low,new device,1,new_device,none,test
+L017003,2026-10-15 12:17:02,U004,campus,DEV-NEW-0083,1,Low,new device,1,new_device,none,test
+L017021,2026-10-15 12:55:46,U011,vpn,DEV-011-1,1,Low,unusual combination of features (Isolation Forest),0,none,none,test
+L017102,2026-10-15 15:15:37,U019,campus,DEV-NEW-0082,1,Low,new device,1,new_device,none,test
+L017156,2026-10-15 18:28:22,U001,foreign_unknown,DEV-NEW-0209,1,Low,new device,1,failed_burst,none,test
+L017157,2026-10-15 18:28:47,U001,foreign_unknown,DEV-NEW-0209,2,Medium,new device; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L017158,2026-10-15 18:29:01,U001,foreign_unknown,DEV-NEW-0209,3,High,new device; burst of 3 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L017160,2026-10-15 18:29:23,U001,foreign_unknown,DEV-NEW-0209,3,High,new device; burst of 4 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L017161,2026-10-15 18:29:40,U001,foreign_unknown,DEV-NEW-0209,3,High,new device; burst of 5 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L017162,2026-10-15 18:30:05,U001,foreign_unknown,DEV-NEW-0209,3,High,new device; burst of 6 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L017163,2026-10-15 18:30:27,U001,foreign_unknown,DEV-NEW-0209,3,High,new device; burst of 7 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L017164,2026-10-15 18:30:49,U001,foreign_unknown,DEV-NEW-0209,3,High,new device; burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,failed_burst,none,test
+L017165,2026-10-15 18:31:17,U001,foreign_unknown,DEV-NEW-0209,3,High,new device; burst of 8 failed logins in 10 minutes; also unusual overall (Isolation Forest),1,takeover_after_burst,none,test
+L017179,2026-10-15 19:03:02,U029,foreign_unknown,DEV-029-1,1,Low,rare location (foreign_unknown),1,location_change,none,test
+L017205,2026-10-15 20:16:12,U024,foreign_unknown,DEV-NEW-0153,3,High,unusual hour (7.7 h from the user's usual time); new device; also unusual overall (Isolation Forest),1,combined,none,test
+L017219,2026-10-15 20:51:42,U031,home_city,DEV-NEW-0124,1,Low,new device,1,new_device,none,test
