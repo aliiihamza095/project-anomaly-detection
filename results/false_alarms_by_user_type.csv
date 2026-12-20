@@ -1,0 +1,5 @@
+user_type,users,normal_logins,false_alarms,false_alarm_pct,anomalies,found,recall
+day_shift,25,1205,3,0.25,46,41,0.89
+evening,15,686,0,0.0,60,56,0.93
+night_shift,10,422,1,0.24,12,11,0.92
+remote_mixed,10,335,0,0.0,9,3,0.33

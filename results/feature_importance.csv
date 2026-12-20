@@ -1,0 +1,21 @@
+model,item,f1_without_it,recall_without_it,f1_drop
+statistical rules,unusual_hour,0.831,0.756,0.064
+statistical rules,new_device,0.789,0.661,0.106
+statistical rules,rare_location,0.868,0.827,0.027
+statistical rules,failure_burst,0.895,0.874,0.0
+Isolation Forest,hour_dev,,,0.082
+Isolation Forest,hour_z,,,0.091
+Isolation Forest,new_device,,,0.0
+Isolation Forest,loc_rarity,,,0.089
+Isolation Forest,failed_attempts,,,0.029
+Isolation Forest,rtt_z,,,0.003
+Isolation Forest,fails_10m,,,0.027
+Isolation Forest,logins_60m,,,0.004
+Extended Isolation Forest,hour_dev,,,0.043
+Extended Isolation Forest,hour_z,,,0.088
+Extended Isolation Forest,new_device,,,0.323
+Extended Isolation Forest,loc_rarity,,,0.065
+Extended Isolation Forest,failed_attempts,,,0.042
+Extended Isolation Forest,rtt_z,,,0.003
+Extended Isolation Forest,fails_10m,,,0.087
+Extended Isolation Forest,logins_60m,,,0.02
