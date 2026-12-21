@@ -3,6 +3,9 @@ import numpy as np
 import pandas as pd
 
 FEATURES = ["hour_dev", "hour_z", "new_device", "loc_rarity", "failed_attempts", "rtt_z", "fails_10m", "logins_60m"]
+MOVE = "move_rarity"          # ninth feature, used by the location rule only (not by the forests)
+ALL_FEATURES = FEATURES + [MOVE]
+N_LOCATIONS = 7
 
 
 def _rolling_count(df, column, window):
@@ -32,4 +35,21 @@ def extract_features(df, profiles):
     tmp["one"] = 1
     f["fails_10m"] = _rolling_count(tmp, "fail", "10min")
     f["logins_60m"] = _rolling_count(tmp, "one", "60min")
-    return f[FEATURES]
+    f[MOVE] = _move_rarity(df, users)
+    return f[ALL_FEATURES]
+
+
+def _move_rarity(df, users):
+    """How unusual is it for this user to go from the previous login's place to this login's place?
+    -log of the smoothed share of the user's training moves that went from the previous place to this one."""
+    d = df.sort_values(["user_id", "timestamp"])
+    prev = d.groupby("user_id")["location_category"].shift().fillna("start")
+    out = pd.Series(0.0, index=d.index)
+    vals = []
+    for u, pv, cur in zip(d["user_id"], prev, d["location_category"]):
+        m = users[u]["moves"]
+        c = m["counts"].get((pv, cur), 0)
+        n = m["totals"].get(pv, 0)
+        vals.append(-np.log((c + 0.5) / (n + 0.5 * N_LOCATIONS)))
+    out[:] = vals
+    return out.reindex(df.index)

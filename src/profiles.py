@@ -1,6 +1,7 @@
 """Normal profile of every user, built from the training days only."""
 from dataclasses import dataclass, field
 import numpy as np
+import pandas as pd
 
 
 @dataclass
@@ -29,7 +30,18 @@ def build_profiles(train):
             "devices": set(g["device_id"]),
             "loc_freq": g["location_category"].value_counts(normalize=True).to_dict(),
             "daily_logins": float(g.groupby("day").size().mean()),
+            "moves": _move_counts(g),
         }
     stats = train.groupby("location_category")["round_trip_time_ms"].agg(["mean", "std"])
     profiles.rtt = {loc: (float(r["mean"]), float(r["std"]) if r["std"] > 0 else 1.0) for loc, r in stats.iterrows()}
     return profiles
+
+
+def _move_counts(g):
+    """How often the user went from one location category to the next (previous login -> this login)."""
+    g = g.sort_values("timestamp")
+    prev = g["location_category"].shift().fillna("start")
+    pairs = pd.DataFrame({"prev": prev.values, "cur": g["location_category"].values})
+    counts = pairs.groupby(["prev", "cur"]).size()
+    totals = pairs.groupby("prev").size()
+    return {"counts": counts.to_dict(), "totals": totals.to_dict()}

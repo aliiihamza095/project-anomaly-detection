@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from src.generator import generate
 from src.preprocess import load_data, time_split
 from src.profiles import build_profiles, circular_hour_stats
-from src.features import extract_features, FEATURES
+from src.features import extract_features, ALL_FEATURES
 from src.detectors import StatisticalDetector
 from src.risk import risk_level, risk_points
 from src.evaluation import evaluate
@@ -42,7 +42,7 @@ def test_profiles_and_features():
     profiles = build_profiles(train)
     assert set(profiles.users) == set(train.user_id.unique())
     feats = extract_features(df, profiles)
-    assert list(feats.columns) == FEATURES and feats.isna().sum().sum() == 0
+    assert list(feats.columns) == ALL_FEATURES and feats.isna().sum().sum() == 0
 
 
 def test_statistical_detector_flags_burst_and_new_device():
@@ -72,3 +72,21 @@ def test_end_to_end_pipeline(tmp_path):
     assert r["combined"]["recall"] > 0.5 and r["statistical"]["f1"] > r["iforest"]["f1"] - 0.5
     assert (tmp_path / "metrics.json").exists() and (tmp_path / "alerts.csv").exists()
     assert set(out["alerts"].risk_level) <= {"Low", "Medium", "High"}
+
+
+def test_extended_isolation_forest_scores_outliers_higher():
+    import numpy as np, pandas as pd
+    from src.eif import ExtendedIsolationForestDetector
+    rng = np.random.default_rng(0)
+    train = pd.DataFrame(rng.normal(size=(600, 3)), columns=["a", "b", "c"])
+    test = pd.DataFrame([[0.0, 0.0, 0.0], [8.0, 8.0, 8.0]], columns=["a", "b", "c"])
+    s = ExtendedIsolationForestDetector(seed=1).fit(train).score(test)
+    assert s.iloc[1] > s.iloc[0]
+
+
+def test_move_rule_is_off_by_default_and_fires_when_switched_on():
+    import pandas as pd
+    from src.detectors import StatisticalDetector
+    feats = pd.DataFrame({"hour_z": [0.0], "new_device": [0], "loc_rarity": [0.0], "fails_10m": [0], "move_rarity": [5.0]})
+    assert StatisticalDetector().predict(feats).iloc[0] == 0
+    assert StatisticalDetector(move=4.5).predict(feats).iloc[0] == 1
